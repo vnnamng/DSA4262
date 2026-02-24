@@ -1,0 +1,4 @@
+{
+  "model_name": "C_hybrid_tfidf_num_lr",
+  "feature_mode": "hybrid"
+}
